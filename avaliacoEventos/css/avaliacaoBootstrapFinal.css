@@ -1,0 +1,54 @@
+body {
+  background: #0A173D;
+  font-family: 'Orbitron', sans-serif;
+  color: white;
+}
+
+/*Classe comentario*/
+.comentario{
+  display: flex;
+  border-radius: 12px;
+  padding: 0.4;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: float 4s ease-in-out infinite;
+  transition: all 0.3s ease;
+  margin: 15px 10px; /* 10px vertical, 5px horizontal */
+
+}
+
+
+
+.comentario img {
+  border: 4px solid; /* a largura da borda */
+  border-radius: 8px;
+  border-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%) 1;
+  display: block;
+}
+
+
+/*Animação de flutuação BASE*/
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/*Animação de flutuação INDIVIDUAL*/
+.av1 { animation-delay: 0s; animation-duration: 3s; }
+.av2 { animation-delay: 0.5s; animation-duration: 3s; }
+.av3 { animation-delay: 0s; animation-duration: 3s; }
+.av4 { animation-delay: 0.5s; animation-duration: 4s; }
+.av5 { animation-delay: 1s; animation-duration: 6s; }
+.av6 { animation-delay: 0s; animation-duration: 3s; }
+.av7 { animation-delay: 1s; animation-duration: 5s; }
+
+
+/*Falta:
+. animação diversificada(efeito zigue zague ou dança)
+. Hover para parar a img quando o cursor passar por cima + pop up*/

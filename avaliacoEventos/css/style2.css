@@ -1,0 +1,266 @@
+/* --- KEYFRAMES para Efeitos de Animação --- */
+
+/* 1. Animação de fundo (Pan) para profundidade */
+@keyframes background-pan {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* 2. Animação de pulso (Neon Pulse) para o botão CTA */
+@keyframes neon-pulse {
+    0% { box-shadow: 0 0 5px #94F623, 0 0 10px #94F623; }
+    50% { box-shadow: 0 0 15px #94F623, 0 0 25px #94F623, 0 0 35px #94F623; }
+    100% { box-shadow: 0 0 5px #94F623, 0 0 10px #94F623; }
+}
+
+/* 3. Animação de piscada (Flicker) para o Título Principal (Recomendado para Home) */
+@keyframes text-flicker {
+    0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        text-shadow: 
+            -0.05rem -0.05rem 1px #0A173D, 
+             0.05rem  0.05rem 1px #94F623, 
+            0 0 0.5rem #94F623, 
+            0 0 2rem #94F623;
+        opacity: 1;
+    }
+    20%, 24%, 55% {        
+        text-shadow: none;
+        opacity: 0.8;
+    }
+}
+
+
+/* --- ESTILOS GERAIS E MENU --- */
+
+.corMenu {
+    width: auto;
+    color: white;
+    font-family: 'Inter';
+    font-weight: bold;
+    font-size: 15px;
+}
+
+@media(min-width:900px) {
+    .corMenu{
+        width: 75%;
+    }
+}
+
+.navbar-toggler{
+    background-color: #ffffffe8 !important; 
+}
+
+/* Interatividade nos links do Menu */
+.navbar-nav .nav-link {
+    transition: color 0.3s ease, text-shadow 0.3s ease; 
+    position: relative;
+    color: white !important; 
+}
+
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+    color: #ffffff !important; /* Muda a cor para o verde neon */
+    text-shadow: 0 0 8px #ffffff; /* Adiciona um brilho neon */
+}
+
+/* Header */
+.navbar{
+    background-color: #0A173D;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    background-color: #01284e !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #02366e; 
+}
+
+.dropdown-item{
+    font-family: 'Inter';
+}
+
+/* Main/Body - Fundo Animado */ 
+body, main {
+    color: #ffffff; 
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    
+    /* GRADIENTE DE FUNDO SUTIL ANIMADO */
+    background: radial-gradient(circle at top left, rgba(148, 246, 35, 0.05), transparent),
+                radial-gradient(circle at bottom right, rgba(10, 23, 61, 0.5), transparent),
+                #0A173D;
+    background-size: 200% 200%; 
+    animation: background-pan 20s linear infinite alternate; 
+}
+
+/* Hero Section */
+.hero-section {
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important;
+}
+
+/* --- ESTILOS DE TEXTO COM TOQUES NEON (PARA CASAMENTO) --- */
+
+/* Título de Seção Pequeno (Tag) com brilho suave */
+.section-tag-small {
+    color: #ffffff; /* Cor neon */
+    font-size: 1rem; 
+    font-weight: 700;
+    letter-spacing: 0.15rem; 
+    text-shadow: 0 0 5px rgba(148, 246, 35, 0.7);
+    transition: all 0.3s ease;
+}
+
+/* Título Principal (H1) - Apenas aplica o flicker se a classe for usada */
+.main-title {
+    font-size: 3.5rem; 
+    color: #ffffff;
+    letter-spacing: 0.05rem;
+    line-height: 1.1;
+    /* Remover 'animation: text-flicker 5s linear infinite;' se não for usado na home */
+}
+
+/* Sub-headline (H2) - Título da seção "VAMOS CRIAR MEMÓRIAS" */
+.sub-headline {
+    font-size: 2.2rem;
+    color: #ffffff; /* Destaque neon */
+    letter-spacing: 0.1rem;
+    text-shadow: 0 0 5px rgba(148, 246, 35, 0.5); 
+}
+
+/* Descrição */
+.description-text {
+    max-width: 650px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #ffffff;
+}
+
+/* --- ESTILOS DE BOTÃO (CTA) --- */
+
+.btn-cta {
+    background: linear-gradient(100deg, #0A173D, #94F623) !important; 
+    border-color: #003066 !important; 
+    color: white !important;
+    
+    padding: 12px 25px; 
+    border-radius: 25px;
+    transition: all 0.3s ease; 
+    font-size: 1.1rem; 
+    white-space: nowrap; 
+
+  
+}
+
+.btn-cta:hover {
+    background: linear-gradient(100deg, #94F623, #0A173D) !important; /* Inverte o gradiente no hover */
+
+    /* ADICIONADO: Aplica o pulso no hover */
+    animation: neon-pulse 1.5s ease-in-out infinite; /* Reduzi para 1.5s para ser mais responsivo */
+
+    box-shadow: 0 0 20px #94F623; /* Brilho inicial */
+    transform: scale(1.05); /* Pequeno zoom */
+}
+/* --- ESTILOS DE IMAGEM/VÍDEO (CASAMENTO) --- */
+
+/* Contêiner de Imagem Principal (Efeito de Quadro Iluminado) */
+.main-image-container {
+    padding: 5px; 
+    background: transparent; 
+    border: none; 
+    transition: all 0.5s ease;
+    border-radius: 5px;
+}
+
+.main-image-container:hover {
+    transform: translateY(-5px); 
+}
+
+.hero-main-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+}
+
+/* Placeholder de Vídeo e caixas (Mockups de Vídeo) */
+.video-placeholder-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.video-box {
+    background-color: #01284e; /* Azul escuro mais consistente */
+    
+    padding: 15px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-box:hover {
+    transform: translateY(-5px) scale(1.02); 
+    
+}
+
+.video-mockup {
+    background-color: #0A173D; /* Fundo interno mais escuro */
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-weight: bold;
+    font-size: 1.5rem;
+   
+}
+
+
+/* --- FOOTER E MEDIA QUERIES --- */
+
+.footer-section {
+    background-color: #001D72;
+    color: white;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+}
+
+.social-follow-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.email-contact {
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+/* ÍCONE DO INSTAGRAM (AGORA MAIOR E INTERATIVO) */
+.social-icon {
+    width: 60px; /* NOVO TAMANHO */
+    height: 60px; /* NOVO TAMANHO */
+    transition: transform 0.3s ease; 
+}
+
+.social-icon:hover {
+    transform: scale(1.2); /* Efeito de zoom no hover */
+}
+
+/* Media Query para telas maiores */
+@media (min-width: 992px) {
+    .main-title {
+        font-size: 4.5rem;
+    }
+
+    .sub-headline {
+        font-size: 2.8rem;
+    }
+
+    .description-text {
+        font-size: 1.2rem;
+    }
+}
