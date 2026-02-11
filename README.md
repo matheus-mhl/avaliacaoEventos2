@@ -1,4 +1,4 @@
-Sessão de Avaliações — Website para Negócio de Eventos
+Sessão de Avaliações — Website para "PRESSÃO TOTAL EVENTOS"
 
 Este projeto consiste no desenvolvimento da seção “Avaliações” de um website institucional voltado para divulgação de serviços de eventos, incluindo casamentos, festas de 15 anos, eventos privados e eventos escolares.
 
